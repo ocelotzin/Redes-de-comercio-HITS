@@ -73,6 +73,20 @@ Redes-de-comercio-HITS/
 
 Si usas otra versión de BACI o los códigos están en otra carpeta, indícalo con `--paises` y `--productos`.
 
+### Características de la red
+
+Con BACI HS92, versión V202601:
+
+| Dato | Valor |
+|---|---|
+| **Periodo de observación** | 1995–2024 (30 años, una red por año) |
+| **Número de países** | 213 en 1995 y 226 en 2024 (entre 213 y 227 por año; 232 distintos en todo el periodo) |
+| **Número de productos** | 5,022 productos HS92 a 6 dígitos (5,017 comerciados en 1995 y 4,637 en 2024), agrupados en 97 capítulos HS y 21 sectores |
+| **Número de aristas** | 19,015 en 1995 y 29,875 en 2024 (máximo de 32,690 en el periodo); cada arista es un flujo país → país con el valor sumado de todos los productos |
+| **Número de capas** | 21 (una por sector HS) en la red multicapa por defecto; 97 con `--por capitulo`. La figura multicapa muestra las 4 de mayor valor: maquinaria, minerales, químicos y transporte |
+
+Los archivos de BACI traen unos 5.0 millones de registros país–país–producto en 1995 y 10.6 millones en 2024.
+
 ## Instalación
 
 Requiere Python 3.9+.
